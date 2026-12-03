@@ -4,7 +4,6 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.compose.compiler)
     alias(libs.plugins.kotlinx.serialization)
-    alias(libs.plugins.google.services)
 }
 
 val localProperties = Properties().apply {
@@ -73,12 +72,6 @@ dependencies {
 
     // Lottie
     implementation(libs.lottie.compose)
-
-    // Firebase
-    implementation(platform(libs.firebase.bom))
-    implementation(libs.firebase.auth)
-    implementation(libs.firebase.firestore)
-    implementation(libs.firebase.storage)
 
     // OpenStreetMap
     implementation(libs.osmdroid)

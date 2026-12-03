@@ -9,6 +9,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
+import com.tensormind.binme.data.ScanHistoryRepository
 import com.tensormind.binme.ui.home.BinMeHomeScreen
 import com.tensormind.binme.ui.onboarding.OnboardingPager
 import com.tensormind.binme.ui.theme.BinMeTheme
@@ -18,6 +19,7 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        ScanHistoryRepository.init(applicationContext)
         enableEdgeToEdge()
 
         // Hide system bars and status bar for immersive full-screen mode

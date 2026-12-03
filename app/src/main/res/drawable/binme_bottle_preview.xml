@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="200dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+    <!-- Soft eco background -->
+    <path
+        android:fillColor="#E2F4EA"
+        android:pathData="M0,0h320v200h-320z" />
+    <path
+        android:fillColor="#D1FAE5"
+        android:pathData="M0,140 Q160,115 320,145 L320,200 L0,200 Z" />
+    <!-- Bottle cap -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M148,32 L172,32 C174,32 175,33 175,35 L175,44 L145,44 L145,35 C145,33 146,32 148,32 Z" />
+    <!-- Bottle neck -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M148,44 L172,44 L178,64 L142,64 Z" />
+    <!-- Bottle body -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:pathData="M142,64 C134,68 130,76 130,86 L130,156 C130,164 136,170 144,170 L176,170 C184,170 190,164 190,156 L190,86 C190,76 186,68 178,64 Z" />
+    <!-- Bottle label -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M131,96 L189,96 L189,136 L131,136 Z" />
+    <!-- Label accent stripe -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.85"
+        android:pathData="M145,110 L175,110 L175,116 L145,116 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M150,120 L170,120 L170,124 L150,124 Z" />
+</vector>
